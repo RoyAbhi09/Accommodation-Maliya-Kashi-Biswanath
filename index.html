@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accommodation | Christmas Puja 2026, Maliya</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero" id="top"></header>
+<nav class="dock" id="nav" aria-label="Main"></nav>
+<main>
+<div id="load"><div class="sk" style="width:45%"></div><div class="sk"></div><div class="sk" style="width:70%"></div></div>
+
+<section id="vFind" hidden>
+ <div class="findcard"><h2>Find your room</h2><p class="mut">Type your name or registration number</p>
+ <form id="ff" class="finder"><input id="fq" required minlength="2" maxlength="60" autocomplete="off" placeholder="Name or registration number" aria-label="Name or registration number"><button class="pill" type="submit">Find</button></form>
+ <div id="fres" aria-live="polite"></div></div>
+ <div class="findcard bwide" id="bcard"><h2>Who is staying where</h2><p class="mut">Building-wise allocations (view only)</p>
+  <div class="bsum" id="bsum"></div><div class="tabs" id="btabs"></div><p class="mut" id="bhead"></p>
+  <div class="bsum"><table class="bt"><thead><tr><th>Room</th><th>Name</th><th>ID</th></tr></thead><tbody id="btb"></tbody></table></div></div>
+</section>
+
+<section id="vPeople" hidden>
+ <div class="stats" id="stats"></div>
+ <div class="types" id="types"></div>
+ <div class="bar"><div class="tabs" id="tabs"></div>
+  <div class="tools"><input id="pq" type="search" class="soft" placeholder="Search name, ID or center" aria-label="Search"><select id="pg" class="soft" aria-label="Gender"><option value="">All</option><option>Male</option><option>Female</option><option>Other</option></select><button class="pill ghost" id="syncb">Sync</button></div></div>
+ <p class="mut" id="pcount"></p><div class="cards" id="pcards"></div><div id="pmore" class="more"></div>
+</section>
+
+<section id="vPay" hidden>
+ <div class="stats" id="pstats"></div>
+ <div class="bar"><div class="tabs" id="ptabs"></div><div class="tools"><input id="yq" type="search" class="soft" placeholder="Search reg. ID, name, center or transaction" aria-label="Search payments"></div></div>
+ <p class="mut" id="ycount"></p><div class="cards" id="ycards"></div>
+</section>
+
+<section id="vRooms" hidden>
+ <div class="stats" id="rstats"></div><div class="cards" id="rbld" style="margin-bottom:18px"></div>
+ <div class="bar"><div class="tools"><input id="rq" type="search" class="soft" placeholder="Search room or name" aria-label="Search rooms"><select id="rb" class="soft" aria-label="Building"></select>
+  <select id="ra" class="soft" aria-label="Availability"><option value="">All rooms</option><option value="free">Has space</option><option value="full">Filled up</option></select></div></div>
+ <details class="bulk"><summary>Set building for the rooms shown</summary><div class="tools"><select id="bb" class="soft" aria-label="Building"></select><button class="pill ghost" id="bapply">Apply</button></div></details>
+ <p class="mut" id="rcount"></p><div class="cards rooms" id="rcards"></div>
+</section>
+</main>
+<footer id="foot"></footer><div id="toast" role="status"></div>
+
+<dialog id="pdlg"><div class="dw" id="pbody"></div></dialog>
+<dialog id="edlg"><div class="dw"><h3 id="et"></h3><form id="ef"><input type="hidden" id="eid">
+ <div class="row"><div><label for="eb">Building</label><select id="eb" class="soft"></select></div><div><label for="eg">Gender rule</label><select id="eg" class="soft"><option value="">Any</option><option>Male</option><option>Female</option></select></div></div>
+ <div class="row"><div><label for="e1">Beds</label><input id="e1" class="soft" type="number" min="0" max="500"></div><div><label for="e2">Floor</label><input id="e2" class="soft" type="number" min="0" max="500"></div><div><label for="e3">Maximum</label><input id="e3" class="soft" type="number" min="0" max="500"></div></div>
+ <div class="row"><div><label for="er">Remarks</label><input id="er" class="soft" maxlength="80"></div></div>
+ <div class="tools"><button class="pill" type="submit">Save</button><button class="pill ghost" type="button" id="ec">Cancel</button></div></form></div></dialog>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
